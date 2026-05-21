@@ -1,0 +1,15 @@
+<h1><%= @entry["title"] %></h1>
+
+<p>
+  <strong>Date:</strong>
+  <%= @entry["occurred_on"] %>
+</p>
+
+<p>
+  <strong>Description:</strong>
+  <%= @entry["description"] %>
+</p>
+
+<p>
+  <a href="/places/<%= @entry["place_id"] %>">Back to place</a>
+</p>
